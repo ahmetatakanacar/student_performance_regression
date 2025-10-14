@@ -1,7 +1,7 @@
 # Student Performance — Regression Models
 This project analyzes student performance using different regression algorithms to predict the **Performance Index** based on features such as study hours, previous scores, sleep hours, and extracurricular activities.
 ---
-## 📘 Dataset
+## Dataset
 (https://www.kaggle.com/datasets/nikhil7280/student-performance-multiple-linear-regression)  
 ---
 ## Libraries Used
@@ -15,13 +15,13 @@ This project analyzes student performance using different regression algorithms 
 | **Decision Tree Regressor**   | 2.3560              | 8.7871             | 0.9762    |
 ---
 ## Visualizations
-### Correlation Heatmap
+Correlation Heatmap
 ![Heatmap](images/heatmap.png)
-### Linear Regression — Actual vs Predicted
+Linear Regression — Actual vs Predicted
 ![Linear Regression](images/linear.png)
-### SVR — Residuals vs Predicted
+SVR — Residuals vs Predicted
 ![SVR](images/svr.png)
-### Decision Tree Regressor — Top 3 Levels
+Decision Tree Regressor — Top 3 Levels
 ![Decision Tree](images/tree.png)
 
 ---
